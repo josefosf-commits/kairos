@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Fiverr gig images</title><style>
+@font-face{font-family:Kalam;font-weight:700;src:url(../videos/_lib/kalam-700.woff2) format("woff2")}
+*{box-sizing:border-box}body{margin:0;overflow:hidden;font:700 40px Kalam;color:#f4efe6}
+section{display:none;position:relative;width:1280px;height:769px;overflow:hidden;background:#151a24}
+section.on{display:block}
+.o{-webkit-text-stroke:14px #0a0c10;paint-order:stroke fill;line-height:1.02}
+.abs{position:absolute}.gold{color:#ffc53d}
+.ph{position:absolute;border:9px solid #0a0c10;border-radius:34px;overflow:hidden;background:#000}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.cap{position:absolute;left:0;right:0;bottom:2%;text-align:center;-webkit-text-stroke:9px #0a0c10;paint-order:stroke fill;line-height:1.05}
+#s1{background:linear-gradient(160deg,#e0607e,#ffa45c 65%,#ffd27a)}
+#s2{background:#f2a65a}#s2 svg{position:absolute;inset:0}
+.st{position:absolute;top:215px;width:340px;text-align:center}
+</style></head><body>
+<section id="s1">
+ <div class="ph" style="left:975px;top:120px;width:300px;height:533px;transform:rotate(7deg)"><img src="cenas/ladrao.png" style="transform:scale(1.35);transform-origin:50% 48%"></div>
+ <div class="ph" style="left:680px;top:55px;width:370px;height:658px;transform:rotate(-3deg)"><img src="cenas/corrida.png" style="transform:scale(1.25);transform-origin:50% 62%"><div class="cap" style="font-size:46px">KEEP<br><span class="gold">MOVING!</span></div></div>
+ <div class="abs o" style="left:60px;top:120px;font-size:126px">2D<br>ANIMATED<br><span class="gold">SHORTS</span></div>
+ <div class="abs" style="left:60px;top:585px;font-size:38px;background:#0a0c10;border-radius:18px;padding:14px 28px 6px">YouTube · Reels · TikTok</div>
+</section>
+<section id="s2"><svg viewBox="0 0 1280 769" id="cast"></svg>
+ <div class="abs o" style="left:0;right:0;top:45px;text-align:center;font-size:92px">CHARACTERS <span class="gold">WITH A STORY</span></div>
+</section>
+<section id="s3">
+ <div class="abs o" style="left:0;right:0;top:50px;text-align:center;font-size:96px">HOW IT <span class="gold">WORKS</span></div>
+ <div id="steps"></div>
+</section>
+<script src="../videos/_lib/rig.js"></script><script src="../videos/_lib/ladrao.js"></script><script>
+const MOM=window.MOM_C||{skin:"#a86f4a",skinD:"#8e5a3a",hood:"#a8436f",hoodD:"#833356",hair:"#17110e",style:"curly"};
+const bust=(c,x,y,s,f)=>{const P=Object.assign({x:960,c},face(f));return `<g transform="translate(${x} ${y}) scale(${s}) translate(-960 -700)">${personBack(P)}${personHead(P,0)}</g>`};
+document.getElementById("cast").innerHTML=`<g transform="scale(.7119)">${streetBg(900)}</g>`+
+ thief(1120,560,1.55,-1,1,0,{mask:"#4fd1ff",grin:1})+
+ bust(MOM,215,769,1.25,{smile:8,look:[4,2]})+bust(FRIEND,830,769,1.25,{smile:9,look:[6,0],browUp:6})+
+ bust(JOSEPH,520,769,1.42,{smile:9,look:[0,3],browAng:.35,mouthW:20});
+document.getElementById("steps").innerHTML=[["escola","1","Send your idea"],["familia","2","Approve the script"],["resposta","3","Get your video"]].map(([i,n,t],k)=>{const x=60+k*410;
+ return `<div class="ph" style="left:${x}px;top:205px;width:340px;height:400px"><img src="cenas/${i}.png" style="object-position:50% 62%"></div><div class="abs" style="left:${x-18}px;top:180px;width:84px;height:84px;border-radius:50%;background:#ffc53d;color:#0a0c10;font-size:56px;text-align:center;line-height:96px">${n}</div><div class="abs" style="left:${x-30}px;width:400px;top:632px;text-align:center;font-size:44px">${t}</div>`}).join("");
+window.show=n=>document.querySelectorAll("section").forEach((s,i)=>s.classList.toggle("on",i===n-1));show(1);
+</script></body></html>
