@@ -1,0 +1,44 @@
+{
+ "name": "FIVERR-SAMPLE-VERTICAL",
+ "duration": 19.82,
+ "fps": 30,
+ "w": 1080,
+ "h": 1920,
+ "lines": [
+  {
+   "id": 1,
+   "audio": "audio/l1.wav",
+   "start": 0.5,
+   "end": 3.38,
+   "text": "Every night, the Later Thief whispers to Joseph."
+  },
+  {
+   "id": 2,
+   "audio": "audio/l2.wav",
+   "start": 3.73,
+   "end": 5.89,
+   "text": "Relax. You can start tomorrow."
+  },
+  {
+   "id": 3,
+   "audio": "audio/l3.wav",
+   "start": 6.34,
+   "end": 10.98,
+   "text": "So Joseph tried one small trick: just five minutes. Right now."
+  },
+  {
+   "id": 4,
+   "audio": "audio/l4.wav",
+   "start": 11.43,
+   "end": 15.91,
+   "text": "Five minutes became twenty. And the thief had nothing left to steal."
+  },
+  {
+   "id": 5,
+   "audio": "audio/l5.wav",
+   "start": 16.36,
+   "end": 18.52,
+   "text": "Got a story? Let's animate it!"
+  }
+ ]
+}
